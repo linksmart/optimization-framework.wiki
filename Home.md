@@ -9,5 +9,5 @@ A full-implementation of OFW offers four APIs:
 -   **command:**  Commands for starting and stopping the framework, while entering optimization parameters.
 -   **models:**  Registry of a new optimization model, which is used for the optimal control and is based in Pyomo
 
-# Getting Started
-[View PDF Document](2020-10-29-LinkSmartDocs-Optimization-Framework-export.pdf)
+## Getting Started
+[PDF](2020-10-29-LinkSmartDocs-Optimization-Framework-export.pdf) | [HTML](2020-10-29-LinkSmartDocs-Optimization-Framework-export.html.zip)
