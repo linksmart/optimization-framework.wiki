@@ -1,1 +1,1 @@
-_Originally written by Gustavo Aragon_
+Originally written by Gustavo Aragon.
