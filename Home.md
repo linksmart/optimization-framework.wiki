@@ -11,5 +11,3 @@ A full-implementation of OFW offers four APIs:
 
 # Getting Started
 [View PDF Document](2020-10-29-LinkSmartDocs-Optimization-Framework-export.pdf)
-
-_Originally written by Gustavo Aragon_
