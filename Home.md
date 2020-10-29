@@ -10,3 +10,4 @@ A full-implementation of OFW offers four APIs:
 -   **models:**  Registry of a new optimization model, which is used for the optimal control and is based in Pyomo
 
 # Getting Started
+[View PDF Document](2020-10-29-LinkSmartDocs-Optimization-Framework-export.pdf)
